@@ -1,0 +1,199 @@
+<html>
+
+<head>
+    <title>Experient_21</title>
+</head>
+<style>
+    body {
+        display: flex;
+        justify-content: center;
+        padding: 1px;
+        background: linear-gradient(to right, #ccccda, #212153);
+        background-size: 600% 600%;
+        color: black
+    }
+
+    .form-container {
+        width: 35%;
+        height: 80%;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px solid black;
+        margin-top: 100px;
+        margin-left: auto;
+        margin-right: auto;
+
+
+    }
+
+    h2 {
+        color: black;
+        text-align: center;
+        font-size: 31px;
+        transition: 0.3s;
+    }
+
+    h2:hover {
+        transform: scale(1.1);
+        text-shadow: 6px 3px 6px whitesmoke;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+
+    }
+
+    input {
+        border: none;
+        border-bottom: 1px solid rgb(119, 117, 117);
+        outline: none;
+        background: transparent;
+        width: 100%;
+        padding-bottom: 20px;
+
+
+    }
+
+    ::placeholder {
+
+        font-weight: bolder;
+        color: black;
+        font-size: 13px;
+    }
+
+    .container {
+        display: flex;
+        gap: 10px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        cursor: pointer;
+    }
+
+    select {
+        background: transparent;
+        float: right;
+        outline: none;
+        border: none;
+        margin-bottom: 7px;
+
+
+
+    }
+
+    textarea {
+        width: 60%;
+        border: none;
+        border-bottom: 1px solid rgb(119, 117, 117);
+        outline: none;
+        background: transparent;
+        width: 100%;
+        padding-bottom: 20px;
+        gap: 20px;
+
+
+
+    }
+
+    .button-row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+margin-left: auto;
+        margin-right: auto;
+
+
+    }
+
+    button {
+
+        border-radius: 40px;
+        width: 40%;
+        height: 30px;
+        padding: 31px;
+        color: white;
+        background-color: black;
+        font-size: 16px;
+        cursor: pointer;
+        border: 1px solid white;
+        text-align: center;
+        opacity: 0.9;
+        margin-left: auto;
+        margin-right: auto;
+    }
+</style>
+
+<body>
+    <h1></h1>
+    <div class="form-container">
+        <h2><b>Student Form</b></h2>
+        <form>
+
+            <input type="text" placeholder="Enter the name" required><br><br><br>
+            <input type="tel" placeholder="Enter your mobile number" required><br><br><br>
+            <input type="email" placeholder="Enter your email" required><br><br><br>
+            <input type="date"></input></b><br><br><br>
+            <div class="container">
+                <div>Gender: </div>
+                <div><input type="radio" radio></div>
+                <div>
+                    <lable>Male</lable>
+                </div>
+
+                <div><input type="radio" required></lable>
+                </div>
+                <div>
+                    <lable>Female</lable>
+                </div><br><br><br>
+            </div>
+
+            <label>Select the Blood group</label>
+            <select required>
+                <option value> </option>
+                <option value="1">B+</option>
+                <option value="2">O+</option>
+                <option value="3">AB+</option>
+                <option value="4">B-</option>
+                <option value="5">O-</option>
+                <option value="6">AB</option>
+            </select><br><br><br>
+
+            <label>Select the Depatment</label>
+            <select>
+                <option value> </option>
+                <option value="1">CM</option>
+                <option value="2">ME</option>
+                <option value="3">CE</option>
+                <option value="4">IF</option>
+                <option value="5">ENTC</option>
+                <option value="6">EJ</option>
+            </select><br><br><br>
+            <div class="container">
+                <div>Course</div>
+                <div><input type="checkbox"></div>
+                <div>C</div>
+                <div><input type="checkbox"></div>
+                <div>Java</div>
+                <div><input type="checkbox"></div>
+                <div>C++</div>
+                <div><input type="checkbox"></div>
+                <div>Python</div>
+                <div><input type="checkbox"></div>
+                <div>HTML</div>
+            </div>
+            <br>
+            <textarea id="address" placeholder="Enter the address">
+</textarea>
+            <br><br><br>
+            <div class="button-row">
+            <button type="submit">Regiteration</button>
+            <button type="reset">Reset</button>
+</div>
+
+        </form>
+    </div>
+</body>
+
+</html>
+<script>
+    function showmsg() {
+        alert('Regiteration complete');
+    }</script>
+
+</html>
